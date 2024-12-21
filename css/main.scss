@@ -9,6 +9,12 @@ body {
 	margin-top: 10vh;
 }
 
+.grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 2em;
+}
+
 .row {
 	margin-left: 0;
 	margin-right: 0;
@@ -44,6 +50,11 @@ body {
 }
 
 .card {
+	display: grid;
+	grid-template-rows: subgrid;
+	grid-template-columns: 1fr auto 1fr;
+	grid-row: span 5;
+	gap: 1em;
 	transition: all 0.8s cubic-bezier(.25, .8, .25, 1);
 
 	&:hover {
@@ -51,10 +62,58 @@ body {
 	}
 }
 
+.card > img {
+	grid-column: span 3;
+	width: 100%;
+	max-height: 220px;
+	object-fit: cover;
+}
+
+.card > :not(img) {
+	grid-column: 2 / 3;
+}
+
+.card > :last-child {
+	padding-bottom: 1em;
+}
+
 .picture {
 	padding-bottom: 2em;
 	height: 100%;
 	width: 100%;
+	object-fit: cover;
+}
+
+.arrow {
+	display: none;
+	width: 50%;
+	height: 50%;
+	top: 0%;
+	right: 0%;
+
+	img {
+		width: 50%;
+		height: 50%;
+	}
+}
+
+@media (min-width: 768px) {
+	.arrow {
+		display: block;
+		top: -20%;
+
+		h6 {
+			top: -22px;
+			left: -100px;
+			max-width: 100px;
+		}
+	}
+}
+
+@media (min-width: 975px) {
+	.arrow {
+		top: -30%;
+	}
 }
 
 @media (min-width: 768px) {
