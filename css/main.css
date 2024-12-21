@@ -60,7 +60,6 @@ body {
 .card:hover {
   box-shadow: 0 3px 25px rgba(0, 0, 0, 0.1), 0 10px 10px rgba(0, 0, 0, 0.15) !important;
 }
-
 .card > img {
   grid-column: span 3;
   width: 100%;
@@ -68,11 +67,9 @@ body {
   -o-object-fit: cover;
      object-fit: cover;
 }
-
 .card > :not(img) {
   grid-column: 2/3;
 }
-
 .card > :last-child {
   padding-bottom: 1em;
 }

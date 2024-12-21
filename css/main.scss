@@ -60,21 +60,21 @@ body {
 	&:hover {
 		box-shadow: 0 3px 25px rgba(0, 0, 0, 0.10), 0 10px 10px rgba(0, 0, 0, 0.15) !important;
 	}
-}
 
-.card > img {
-	grid-column: span 3;
-	width: 100%;
-	max-height: 220px;
-	object-fit: cover;
-}
+	> img {
+		grid-column: span 3;
+		width: 100%;
+		max-height: 220px;
+		object-fit: cover;
+	}
 
-.card > :not(img) {
-	grid-column: 2 / 3;
-}
+	> :not(img) {
+		grid-column: 2 / 3;
+	}
 
-.card > :last-child {
-	padding-bottom: 1em;
+	> :last-child {
+		padding-bottom: 1em;
+	}
 }
 
 .picture {
